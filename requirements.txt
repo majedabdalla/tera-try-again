@@ -1,0 +1,15 @@
+# Telegram MTProto client (includes TgCrypto for fast encryption)
+pyrogram==2.0.106
+TgCrypto==1.2.5
+
+# Async HTTP client for TeraBox API calls and downloads
+aiohttp==3.9.5
+
+# Async MongoDB driver
+motor==3.4.0
+
+# pymongo with SRV support for MongoDB Atlas connection strings
+pymongo[srv]==4.7.2
+
+# DNS resolution for mongodb+srv:// URIs
+dnspython==2.6.1
