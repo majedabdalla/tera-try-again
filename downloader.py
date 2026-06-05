@@ -23,6 +23,7 @@ TERABOX_DOMAINS: frozenset[str] = frozenset({
     "terabox.com",         "www.terabox.com",
     "teraboxapp.com",      "www.teraboxapp.com",
     "1024tera.com",        "www.1024tera.com",
+    "1024terabox.com",     "www.1024terabox.com",     # ← ADDED
     "teraboxlink.com",     "www.teraboxlink.com",
     "terafileshare.com",   "www.terafileshare.com",
     "4funbox.co",          "www.4funbox.co",
@@ -59,13 +60,14 @@ _BASE_HEADERS: dict[str, str] = {
 
 # TeraBox errno → human-readable message
 _ERRNO_MAP: dict[int, str] = {
-    -6:   "Invalid or expired cookie. Please refresh TERABOX_COOKIE.",
-    2:    "This share link has been cancelled or does not exist.",
-    4:    "Login is required to access this share link.",
-    9:    "File not found.",
-    110:  "Share link has expired.",
-    111:  "Share link is private or has been deleted.",
-    9013: "Too many requests – TeraBox is rate-limiting. Try again later.",
+    -6:     "Invalid or expired cookie. Please refresh TERABOX_COOKIE.",
+    2:      "This share link has been cancelled or does not exist.",
+    4:      "Login is required to access this share link.",
+    9:      "File not found.",
+    110:    "Share link has expired.",
+    111:    "Share link is private or has been deleted.",
+    400210: "Session expired or invalid cookie. Please refresh TERABOX_COOKIE.",  # ← ADDED
+    9013:   "Too many requests – TeraBox is rate-limiting. Try again later.",
 }
 
 # File category int → media type hint
