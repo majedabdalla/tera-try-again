@@ -315,7 +315,7 @@ async def cmd_help(client: Client, message: Message) -> None:
         "/mylimit – Check your remaining downloads today\n"
         "/premium – How to get premium status\n\n"
         "**Supported domains:**\n"
-        "terabox.com · teraboxapp.com · 1024tera.com\n"
+        "terabox.com · teraboxapp.com · 1024tera.com · 1024terabox.com\n"  # ← ADDED 1024terabox.com
         "4funbox.co · mirrobox.com · nephobox.com · and more\n\n"
         "**Limits (free):**\n"
         f"• {config.FREE_DAILY_LIMIT} files per day\n"
@@ -683,7 +683,7 @@ async def handle_text(client: Client, message: Message) -> None:
         if "http" in text.lower():
             await message.reply_text(
                 "⚠️ That doesn't look like a supported TeraBox link.\n"
-                "Supported domains include terabox.com, teraboxapp.com, 1024tera.com, and more.\n\n"
+                "Supported domains include terabox.com, teraboxapp.com, 1024tera.com, 1024terabox.com, and more.\n\n"  # ← UPDATED
                 "Use /help for more info."
             )
         return
